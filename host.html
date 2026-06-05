@@ -1,0 +1,26 @@
+<h1>HOST 🎮</h1>
+
+<button onclick="create()">CREATE ROOM</button>
+<h2 id="code"></h2>
+
+<input id="q" placeholder="Question"><br><br>
+
+<input id="a" placeholder="A">
+<input id="b" placeholder="B">
+<input id="c" placeholder="C">
+<input id="d" placeholder="D"><br><br>
+
+<input id="correct" placeholder="Correct A/B/C/D">
+
+<button onclick="send()">START</button>
+
+<h3 id="timer"></h3>
+
+<h2>Players</h2>
+<pre id="players"></pre>
+
+<h2>Answers (HOST ONLY)</h2>
+<pre id="answers"></pre>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="host.js"></script>

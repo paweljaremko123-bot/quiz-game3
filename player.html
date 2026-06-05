@@ -1,0 +1,16 @@
+<h1>QUIZ GAME 🎯</h1>
+
+<input id="code" placeholder="ROOM CODE">
+<input id="name" placeholder="NAME">
+<button onclick="join()">JOIN</button>
+
+<h2 id="question"></h2>
+<h3 id="timer"></h3>
+
+<button onclick="answer('A')">A</button>
+<button onclick="answer('B')">B</button>
+<button onclick="answer('C')">C</button>
+<button onclick="answer('D')">D</button>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="player.js"></script>
